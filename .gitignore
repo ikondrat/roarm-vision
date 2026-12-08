@@ -1,0 +1,26 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# C++
+*.o
+*.so
+*.a
+compile_commands.json
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Recordings are large; keep them out of git
+*.mcap
+*.bag
+*.db3
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
